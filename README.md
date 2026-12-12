@@ -2,9 +2,9 @@
 
 # Aakash Jha
 
-**Backend-leaning Full Stack Engineer · BCA @ MDU · ROHTAK, IN**
+** Full Stack Developer · BCA @ MDU · ROHTAK, IN**
 
-*"Open to internships · Building in public · DSA every day"*
+*"Open to internships"*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-aakashjha7-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aakashjha7)
 [![LeetCode](https://img.shields.io/badge/LeetCode-50%2B_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/aakashjha72)
@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| 🎓 | **BCA 4th Sem** · Graduating **2027** |
+| 🎓 | **BCA Student** · Graduating **2027** |
 | 🔭 | Building a **real-time collaborative task manager** (WebSockets + JWT) |
 | 📚 | Grinding **Striver's A2Z DSA** + System Design fundamentals |
 | 🎯 | Goal: **SDE Intern 2027 → MAANG long-term** |
@@ -57,9 +57,9 @@
 
 ## 🚀 Featured Projects
 
-### [📋 TaskFlow — Real-time Collaborative Task Manager](YOUR_REPO_LINK)
+### [Full stack social media app using modern tech stack.]
 
-> Multi-user task board with real-time sync via WebSockets. JWT auth, role-based access (admin/member), live activity feed.
+>  JWT auth, role-based access (admin/user), live activity feed.
 
 **💡 Why it's interesting:** Had to think about event-driven architecture, handling dropped connections, and broadcasting state changes efficiently.
 
@@ -73,18 +73,7 @@
 
 ---
 
-### [🔗 URL Shortener with Analytics](YOUR_REPO_LINK)
 
-> Generates short URLs and tracks clicks — referrer, device type, geo. Redis cache cut avg latency ~10x on repeated hits.
-
-**💡 Interesting decision:** Chose base62 encoding over UUIDs to keep slugs short and URL-safe without a lookup table.
-
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
-
-🔗 [Live Demo](YOUR_DEMO_LINK)
 
 ---
 
